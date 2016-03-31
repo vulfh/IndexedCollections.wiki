@@ -3,4 +3,9 @@ The ordinary dictionary  or hashtable  usually satisfy software developer needs,
 Imagine you have a dictionary of persons, where  the key is person ID.  Assume an object has first name and last name.  There is no difficulties to fetch person by ID, but what if we want to search person by last name as well.  We have only two possibilities.  The first one is: each time we need to find a person by last name just run over the dictionary and look for specific last name.  The second one is to maintain an additional dictionary where we store some index the for original dictionary  last name. <br/>
 The Indexed Dictionary allows you to use as regular dictionary on the one hand, and define index properties on the other.
 
+<br/>
+## Usage
+Let’s go over the example with person  from above and will solve using Indexed Dictionary. Assume, we have a person object, which looks like:
+
+
 
