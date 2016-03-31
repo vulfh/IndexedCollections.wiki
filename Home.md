@@ -31,7 +31,10 @@ Let’s go over the example with person  from above and will solve using Indexed
 _**IMPORTANT**_<br/>
 All the properties, which are marked either as Key or as Index must implement GetHashCode method, and it must return different hash codes for different values and identical hash codes for identical values.<br/><br/>
 Now, let’s define the dictionary:<br/>
-    IndexedDictionary<int,Person> people = new IndexedDictionary<int, Person>();
+
+
+
+      IndexedDictionary<int,Person> people = new IndexedDictionary<int, Person>();
 
 
 
