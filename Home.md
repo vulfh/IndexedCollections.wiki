@@ -1,4 +1,5 @@
 ##  Preliminaries 
+Indexed dictionary is the first collection object in the indexed collections family.<br/>
 The ordinary dictionary  or hashtable  usually satisfy software developer needs, but sometimes  there is a need to find stored item not only by  keys, but  by some additional property as well. It is just like in database where we have   a  key   by row and we index certain fields. For this purpose I propose to use the following in the dictionary .<br/>
 Imagine you have a dictionary of persons, where  the key is person ID.  Assume an object has first name and last name.  There is no difficulties to fetch person by ID, but what if we want to search person by last name as well.  We have only two possibilities.  The first one is: each time we need to find a person by last name just run over the dictionary and look for specific last name.  The second one is to maintain an additional dictionary where we store some index the for original dictionary  last name. <br/>
 The Indexed Dictionary allows you to use as regular dictionary on the one hand, and define index properties on the other.
@@ -28,7 +29,10 @@ Let’s go over the example with person  from above and will solve using Indexed
 **Key** - attribute defines a key property in the class. Indexed Dictionary will look for this attribute. In case it will not find it will raise an exception of NoKeyPropertyException.<br/>
 **Index** - attribute defines a property which will used as index. It means, that the the is marked as a field, that the dictionary can queried by. There two types of indexes: Unique and not Unique. The only difference between them is, that ,surprisingly,  the values of unique property should be unique in the dictionary.<br/>
 _**IMPORTANT**_<br/>
-All the properties, which are marked either as Key or as Index must implement GetHashCode method, and it must return different hash codes for different values and identical hash codes for identical values.
+All the properties, which are marked either as Key or as Index must implement GetHashCode method, and it must return different hash codes for different values and identical hash codes for identical values.<br/><br/>
+Now, let’s define the dictionary:<br/>
+    IndexedDictionary<int,Person> people = new IndexedDictionary<int, Person>();
+
 
 
 
