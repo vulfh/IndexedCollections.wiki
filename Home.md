@@ -25,6 +25,13 @@ Let’s go over the example with person  from above and will solve using Indexed
         }
      }
 
+**Key** - attribute defines a key property in the class. Indexed Dictionary will look for this attribute. In case it will not find it will raise an exception of NoKeyPropertyException.<br/>
+**Index** - attribute defines a property which will used as index. It means, that the the is marked as a field, that the dictionary can queried by. There two types of indexes: Unique and not Unique. The only difference between them is, that ,surprisingly,  the values of unique property should be unique in the dictionary.<br/>
+_**IMPORTANT**_<br/>
+All the properties, which are marked either as Key or as Index must implement GetHashCode method, and it must return different hash codes for different values and identical hash codes for identical values.
+
+
+
 
 
 
