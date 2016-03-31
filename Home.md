@@ -8,4 +8,24 @@ The Indexed Dictionary allows you to use as regular dictionary on the one hand, 
 Let’s go over the example with person  from above and will solve using Indexed Dictionary. Assume, we have a person object, which looks like:
 
 
+    class Person
+    {
+       [Key]
+       public int Id { get; set; }
+
+        [Index]
+        public string LastName { get; set; }
+
+        [Index]
+        public string FirstName { get; set; }
+
+        public override string ToString()
+        {
+            return string.Format("{0} - {1},{2}", Id, LastName, FirstName);
+        }
+     }
+
+
+
+
 
