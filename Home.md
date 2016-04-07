@@ -58,8 +58,18 @@ _1 - using indexer_<br/>
 
     Person p = people[1];
 _2 - using the GetByTemplate method_<br/>
+
      Person t = new Person(){Id = 1,FirstName = “John”};
      Person [] p  = people.GetByTemplate(t,LogicOperator.OR,true);
+<br/>
+Let’s go over the parameters of the method. The very first parameter is template by which we are going to select the <br/>parameters. Indexed dictionary takes into account properties which are marked either as Key or as Index. If I wanted <br/>to match items by indexed properties only, ignoring the key, I must provide the very last parameter  as false, <br/>otherwise it should be true. It is a default parameter and its default value is true.<br/>
+The second parameter tells the dictionary how to perform matching of the items. <br/>
+ **OR** - tells, that match of any of marked property of provided template will add item to result set<br/>
+**AND** - tells, that only match of all marked properties of provided template will add item to result set<br/>
+ **AND_IGNORE_NULLS** - just like and, but the template marked properties, which have nulls as values will be ignored during <br/>the matching process.<br/>
+**NOT** - Items, which have at least one not identical marked property value will be added to the result set.<br/>
+The third parameter tells dictionary whether encounter key property in matching process. If value of this parameter is <br/>false, the key property will be ignored in the matching process. This default parameter and its default value is true.<br/>
+
 
 
 
