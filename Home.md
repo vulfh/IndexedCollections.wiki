@@ -36,6 +36,26 @@ Now, let’s define the dictionary:<br/>
 
       IndexedDictionary<int,Person> people = new IndexedDictionary<int, Person>();
 
+It pretty reminds the declaration of regular dictionary :<br/>
+**int** -  type of key <br/>
+**Person** - type of value <br/><br/>
+
+## Add item
+Now let’s add an item <br/>
+_Step one:_ create a Person instance:<br/>
+
+      Person p1 = new Person(){Id = 1,First = “ John”, LastName = “Johnson”}
+_Step two:_ add the instance to dictionary:<br/>
+        people.Add(p1);
+We do not pass the key value explicitly, since the property **Id** of **Person** class had been marked as Key already.<br/>
+Another way to add item to the dictionary is to use the indexer ([]).<br/>
+       people[p1.Id]  = p1
+
+
+
+
+
+
 
 
 
